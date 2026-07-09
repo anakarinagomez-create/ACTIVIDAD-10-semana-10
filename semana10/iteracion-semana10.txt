@@ -1,0 +1,12 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+- Tarea 1: Registrar el reporte sobre el estado de la obra con evidencias fotográficas.
+- Tarea 2: Clasificar las solicitudes por estado en el tablero de control.
+
+2. ¿Por qué son las más importantes?
+Porque sin capturar los datos del territorio no existe materia prima para trabajar, y sin ordenarlos en el tablero el equipo no sabría qué priorizar ni cómo avanzar de forma organizada.
+
+3. Definición de "Terminado"
+Para mí, una tarea está terminada cuando cumple con:
+1. Criterios cumplidos: Hace exactamente lo que se solicitó.
+2. Evidencia registrada: Tiene un enlace, captura o documento que prueba su desarrollo.
+3. Revisión aprobada: Fue verificada y validada por el coordinador o el equipo.

@@ -1,0 +1,13 @@
+1. Evento:
+El evento que activa el flujo (Webhook / Trigger) es cuando un ciudadano registra una nueva solicitud o reporte en el formulario de la plataforma comunitaria, guardándose en la base de datos.
+
+2. Mensaje:
+Se enviaría un mensaje de alerta genérico y logístico para el equipo:
+"Alerta de Veeduría: Se ha registrado un nuevo reporte comunitario sobre obras públicas. Estado actual: Pendiente. Por favor, ingresa al tablero de ClickUp para revisar los detalles y asignar un encargado."
+
+3. Qué información no debería enviarse:
+- Nombres o apellidos completos de quien denuncia.
+- Números de documento de identidad (cédula, pasaporte, etc.).
+- Direcciones exactas de domicilio o geolocalización residencial.
+- Datos de contacto directo como teléfonos personales o correos electrónicos.
+- Contraseñas, llaves de API o archivos adjuntos que contengan datos sensibles expuestos.

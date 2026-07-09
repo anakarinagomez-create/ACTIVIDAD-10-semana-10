@@ -1,0 +1,3 @@
+Como veedor comunitario quiero registrar de forma segura un reporte sobre el estado de la obra pública para documentar las irregularidades con evidencias fotográficas.
+Como miembro de la comunidad quiero recibir una notificación automática en Telegram cuando el estado de mi reporte cambie para estar al tanto de los avances de la investigación sin revelar mis datos personales.
+Como ciudadano activo quiero visualizar un mapa público anonimizado con los reportes del sector para identificar cuáles son las zonas con más promesas incumplidas por la alcaldía.
